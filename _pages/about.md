@@ -17,22 +17,25 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Zeming Zhuang (庄泽铭), currently studying for a Ph.D. degree in Clemson University advised by [Prof. Lan Emily Zhang](https://sites.google.com/view/lan-zhang/home). I received my master degree in Information and Communication Engineering at [iData Lab](https://faculty.sist.shanghaitech.edu.cn/faculty/shiym/group.html) in [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/) advised by [Prof. Yang Yang](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YANG-Yang/yyiot), [Prof. Yuanming Shi](https://faculty.sist.shanghaitech.edu.cn/faculty/shiym/) and [Prof. Dingzhu Wen](https://dingzhuwen.github.io/).
+Hi, I'm Zeming Zhuang (庄泽铭). I received my master degree in Information and Communication Engineering at [iData Lab](https://faculty.sist.shanghaitech.edu.cn/faculty/shiym/group.html) in [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/) advised by [Prof. Yang Yang](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YANG-Yang/yyiot), [Prof. Yuanming Shi](https://faculty.sist.shanghaitech.edu.cn/faculty/shiym/) and [Prof. Dingzhu Wen](https://dingzhuwen.github.io/).
 
-My research interest includes optimization and machine learning methods in resource allocation and deployment of integrated-sensing-communication-computation and other distributed networks such as federated learning.
+<!-- in Clemson University advised by [Prof. Lan Emily Zhang](https://sites.google.com/view/lan-zhang/home) -->
 
-Please feel free to access my [CV](https://www.xxcpeter.tech/assets/CV_ZZhuang.pdf).
+My research interest includes optimization and machine learning methods in resource allocation and deployment of integrated-sensing-communication-computation and AI security in wireless networks.
+
+Please feel free to access my [CV](https://www.xxcpeter.tech/assets/CV_Zeming.pdf).
 
 # 📖 Educations
-- *2024.08 - present*, Ph.D. in Electrical and Electronics Engineering, Holcombe Department of Electrical and Computer Engineering, Clemson University, U.S.
+<!-- - *2024.08 - 2026.08*, Master of Electrical Engineering, Holcombe Department of Electrical and Computer Engineering, Clemson University, U.S. -->
 - *2021.09 - 2024.06*, Master of Science in Information and Communication Engineering, School of Information Science and Technology, ShanghaiTech University, China. 
 - *2017.09 - 2021.06*, Bachelor of Science in Electrical Information Engineering, School of Information Science and Technology, ShanghaiTech University, China. 
 - *2017.09 - 2021.06*, Minor in Finance, School of Entreprenuership and Management, ShanghaiTech University, China. 
 
 # 🔥 News
-- *2025.10*: &nbsp;🎉🎉 Paper on multi-task decentralized ISCC inference is accepted by IEEE Transactions on Wireless Computing (TWC).
-- *2023.08*: &nbsp;🎉🎉 Paper on decentralized full duplex aircomp is accepted and will be presented at 2023 IEEE Global Communications Conference (GLOBECOM), Kuala Lumpur, Malaysia.
-- *2023.06*: &nbsp;🎉🎉 Paper on ISAC enabled collaborative edge inference is accepted by IEEE Transactions on Wireless Computing (TWC).
+- *2026.09*: &nbsp;🎉🎉 Our paper on camera-side optical attack is accepted by Network and Distributed System Security (NDSS) Symposium.
+- *2025.10*: &nbsp;🎉🎉 Our paper on multi-task decentralized ISCC inference is accepted by IEEE Transactions on Wireless Computing (TWC).
+- *2023.08*: &nbsp;🎉🎉 Our paper on decentralized full duplex aircomp is accepted and will be presented at 2023 IEEE Global Communications Conference (GLOBECOM), Kuala Lumpur, Malaysia.
+- *2023.06*: &nbsp;🎉🎉 Our paper on ISAC enabled collaborative edge inference is accepted by IEEE Transactions on Wireless Computing (TWC).
 
 # 📝 Publications 
 
@@ -48,8 +51,8 @@ Please feel free to access my [CV](https://www.xxcpeter.tech/assets/CV_ZZhuang.p
 </div>
 </div> -->
 
-- Q. He, **Z. Zhuang**, Y. Wu, L. Zhang, X. Yuan, “Scratched Lenses, Shifted Depth: Passive Camera-Side Optical Attacks,” submitted to NDSS 2027.
-- L. Zhang, C. Liang, **Z. Zhuang**, Y. Sun, F. Fang, X. Yuan, and D. Niyato, “Secure Semantic Communications via AI Defenses: Fundamentals, Solutions, and Future Directions,” submitted to IEEE Commun. Surveys Tuts
+- Q. He, **Z. Zhuang**, Y. Wu, L. Zhang, X. Yuan, “Scratched Lenses, Shifted Depth: Passive Camera-Side Optical Attacks,” accepted by NDSS 2027 \[[pdf](https://www.xxcpeter.tech/assets/pubs/NDSS27_Scratched Lenses, Shifted Depth.pdf)\].
+- L. Zhang, C. Liang, **Z. Zhuang**, Y. Sun, F. Fang, X. Yuan, and D. Niyato, “Secure Semantic Communications via AI Defenses: Fundamentals, Solutions, and Future Directions,” accepted by IEEE Commun. Surveys Tuts \[[arXiV](https://arxiv.org/abs/2602.22134v2)\].
 - C. Wang, **Z. Zhuang**, D. Wen, Y. Shi, X. Wang, "Decentralized Integration of Sensing-Communication-Computation for Multi-Task Edge AI Inference", IEEE Transactions on Wireless Communications (TWC) \[[pdf](https://www.xxcpeter.tech/assets/pubs/TWC25_Decentralized_ISCC.pdf)\]
 - **Z. Zhuang**, D. Wen, Y. Shi, G. Zhu, S. Wu and D. Niyato, "Integrated Sensing-Communication-Computation for Over-the-Air Edge AI Inference", IEEE Transactions on Wireless Communications (TWC) \[[pdf](https://www.xxcpeter.tech/assets/pubs/TWC23_ISAC_Aircomp_Edge_Inference.pdf)\]
 - **Z. Zhuang**, D. Wen, Y. Shi, "Decentralized Over-the-Air Computation for Edge AI Inference with Integrated Sensing and Communication", 2023 IEEE Global Communications Conference (GLOBECOM), Kuala Lumpur, Malaysia \[[pdf](https://www.xxcpeter.tech/assets/pubs/GC23_Decentralize_FD_EdgeAI.pdf)\] \[[slide](https://www.xxcpeter.tech/assets/pubs/GC23_slide.pdf)\]
